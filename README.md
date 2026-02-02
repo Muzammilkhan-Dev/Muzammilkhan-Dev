@@ -16,6 +16,7 @@ I love developing small projects, learning new tech, and exploring open-source. 
 
 ## 🚀 Projects
 - [📁 Mini Project](https://muzammilkhan-dev.github.io/mini-project/) - A small project demonstrating my skills in HTML, CSS, and Python.
+- [🌐 Web Page Clone - Salesforce Nonprofit UI](https://muzammilkhan-dev.github.io/salesforce-nonprofit-ui-clone/) - A front-end UI clone of a random page inspired by the Salesforce Nonprofit website. Built using **HTML & CSS** for learning purposes. [Repo](https://github.com/muzammilkhan-dev/salesforce-nonprofit-ui-clone)
 
 ---
 
