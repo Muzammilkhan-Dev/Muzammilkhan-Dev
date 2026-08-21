@@ -1,15 +1,15 @@
 # Hey 👋 I’m Muzammil
 
-I’m learning **Python & JavaScript**.  
+I’m learning **Java & Springboot**.  
 I love developing small projects, learning new tech, and exploring open-source. 🚀
 
 ---
 
 ## 💻 Tech Stack
-- 🐍 **Python**  
+- 🐍 **Java**  
 - 🌐 **HTML & CSS**  
 - ⚡ **JavaScript** (learning)  
-- 🌱 **Django** (learning)  
+- 🌱 **Spring boot** (learning)  
 - 🛠️ **Tools:** Git, VS Code
 
 ---
